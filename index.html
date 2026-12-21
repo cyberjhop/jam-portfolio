@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- PLACEHOLDER tags: link-preview crawlers do not run JavaScript, so edit these by hand (see README). -->
+  <title>Jam [Surname] | Developer, designer and video editor (placeholder)</title>
+  <meta name="description" content="[Placeholder description: one sentence about what you make and who you make it for.]">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jam [Surname] | Developer, designer and video editor (placeholder)">
+  <meta property="og:description" content="[Placeholder description: one sentence about what you make and who you make it for.]">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="https://example.com/assets/placeholder/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#121316">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23121316'/%3E%3Ccircle cx='8' cy='8' r='4' fill='%23FF4D3D'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="topbar">
+    <a class="topbar__project" href="#intro" data-bind="projectFile"></a>
+    <nav class="sections-nav" aria-label="Sections">
+      <ul>
+        <li><a href="#intro" data-section="intro">Intro</a></li>
+        <li><a href="#work" data-section="work">Work</a></li>
+        <li><a href="#about" data-section="about">About</a></li>
+        <li><a href="#contact" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="timecode" aria-hidden="true"><span class="timecode__value">00:00:00:00</span></div>
+    <div class="topbar__progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <div class="playline" aria-hidden="true"></div>
+
+  <noscript>
+    <p class="noscript">This portfolio needs JavaScript to show its content. Please turn JavaScript on and reload the page.</p>
+  </noscript>
+
+  <main id="main">
+    <section id="intro" class="scene scene--intro" aria-labelledby="intro-title">
+      <div class="scene__inner">
+        <p class="slate"><span class="slate__text">Scene 01 / Intro</span></p>
+        <h1 id="intro-title" class="intro__name" data-bind="name"></h1>
+        <ul class="roles" data-render="roles"></ul>
+        <p class="intro__tagline" data-bind="tagline"></p>
+        <div class="intro__actions">
+          <button type="button" class="btn btn--primary" data-action="reel">
+            <svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+            Play the reel
+          </button>
+          <a class="btn btn--ghost" href="#contact">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="scene scene--work" aria-labelledby="work-title">
+      <div class="stage">
+        <div class="monitor">
+          <div class="monitor__main">
+            <div class="monitor__head">
+              <h2 id="work-title" class="slate slate--inline"><span class="slate__text">Scene 02 / Work</span></h2>
+              <p class="monitor__status" data-render="status"><span class="lamp" aria-hidden="true"></span><span class="monitor__status-text">Standby</span></p>
+            </div>
+            <div class="viewer">
+              <div class="viewer__frame" data-render="viewer">
+                <div class="viewer__media" data-render="media"></div>
+                <div class="viewer__safe" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="transport" role="group" aria-label="Player controls">
+              <button type="button" class="tbtn" data-action="prev" aria-label="Previous clip">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3h2v10H3zM14 3v10L6 8z"/></svg>
+              </button>
+              <button type="button" class="tbtn tbtn--play" data-action="toggle" aria-label="Play">
+                <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/></svg>
+              </button>
+              <button type="button" class="tbtn" data-action="next" aria-label="Next clip">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 3h2v10h-2zM2 3v10l8-5z"/></svg>
+              </button>
+              <p class="transport__count" data-render="count">-- / --</p>
+            </div>
+          </div>
+          <aside class="clipinfo" aria-label="Clip info" data-render="clipinfo"></aside>
+        </div>
+      </div>
+
+      <div class="timeline" data-render="timeline">
+        <div class="tl__heads" aria-hidden="true">
+          <div class="tl__head tl__head--ruler"></div>
+          <div class="tl__head" data-track="code"><span class="chip">C</span>Code</div>
+          <div class="tl__head" data-track="design"><span class="chip">D</span>Design</div>
+          <div class="tl__head" data-track="video"><span class="chip">V</span>Video</div>
+        </div>
+        <div class="tl__body">
+          <div class="tl__ruler" aria-hidden="true"></div>
+          <div class="tl__lanes" aria-hidden="true">
+            <div class="tl__lane" data-track="code"></div>
+            <div class="tl__lane" data-track="design"></div>
+            <div class="tl__lane" data-track="video"></div>
+          </div>
+          <div class="tl__cards" aria-hidden="true"></div>
+          <ol class="tl__clips" aria-label="Clips"></ol>
+          <div class="tl__playhead" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="scene scene--about" aria-labelledby="about-title">
+      <div class="scene__inner">
+        <p class="slate"><span class="slate__text">Scene 03 / About</span></p>
+        <h2 id="about-title" class="scene__title">About</h2>
+        <div class="about" data-render="about"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="scene scene--contact" aria-labelledby="contact-title">
+      <div class="scene__inner">
+        <p class="slate"><span class="slate__text">Scene 04 / Contact</span></p>
+        <h2 id="contact-title" class="scene__title">Export</h2>
+        <div class="contact" data-render="contact"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="content.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
